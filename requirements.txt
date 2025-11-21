@@ -1,0 +1,17 @@
+# Core Scientific Libraries
+numpy
+torch>=2.0.0
+
+# Evolutionary Computation Framework
+deap
+
+# Machine Learning Utilities & Datasets
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+networkx
+
+# Notebook Environment
+jupyter
